@@ -1,0 +1,72 @@
+{
+  "name": "wuid-tunnel-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "test": "echo 'Frontend tests not implemented yet' && exit 0",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "build:setup": "node scripts/build.js setup",
+    "build:test": "node scripts/build.js test",
+    "build:frontend": "node scripts/build.js frontend",
+    "build:tauri": "node scripts/build.js tauri",
+    "build:all": "node scripts/build.js all",
+    "build:release": "node scripts/build.js release",
+    "build:cross": "node scripts/build.js cross",
+    "package": "npm run build:all && npm run build:release",
+    "clean": "rm -rf dist dist-tauri releases node_modules/.vite",
+    "check": "npm run lint && npm run build:test"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-dialog": "^2.0.0",
+    "@tauri-apps/plugin-fs": "^2.0.0",
+    "@tauri-apps/plugin-shell": "^2.0.0",
+    "html2canvas": "^1.4.1",
+    "lucide-react": "^0.562.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.11.0",
+    "recharts": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.3",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.27",
+    "tailwindcss": "^3.3.3",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.4"
+  },
+  "browserslist": [
+    "chrome 86"
+  ],
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wuidtunnel/wuidtunnel.git"
+  },
+  "keywords": [
+    "gui-testing",
+    "automation",
+    "tauri",
+    "react",
+    "typescript",
+    "webdriver",
+    "cross-platform"
+  ],
+  "author": "WuidTunnel Team",
+  "license": "MIT",
+  "description": "WuidTunnel - 自动化GUI测试工具"
+}

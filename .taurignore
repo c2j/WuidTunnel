@@ -1,0 +1,8 @@
+# Tauri ignore file - files and directories to ignore during development
+data/
+*.db
+*.db-shm
+*.db-wal
+target/
+node_modules/
+.git/

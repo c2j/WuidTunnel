@@ -1,0 +1,44 @@
+[package]
+name = "wuid-tunnel"
+version = "0.1.0"
+description = "WuidTunnel - 第四代自动化界面测试工具"
+authors = ["WuidTunnel Team"]
+license = "MIT"
+repository = "https://github.com/wuid-tunnel/wuid-tunnel"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[build-dependencies]
+tauri-build = { version = "2.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.0", features = [] }
+tauri-plugin-dialog = "2.0"
+tauri-plugin-fs = "2.0"
+tauri-plugin-shell = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+thiserror = "1.0"
+uuid = { version = "1.0", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "sqlite", "chrono", "uuid"] }
+thirtyfour = "0.32"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+regex = "1.0"
+base64 = "0.21"
+
+[dev-dependencies]
+proptest = "1.0"
+tokio-test = "0.4"
+
+[features]
+# This feature is used for production builds or when a dev server is not specified, DO NOT REMOVE!!
+custom-protocol = ["tauri/custom-protocol"]
+
+[[bin]]
+name = "wuid-tunnel"
+path = "src/main.rs"
