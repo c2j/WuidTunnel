@@ -23,7 +23,11 @@ export default defineConfig(async () => ({
         }
       : undefined,
     watch: {
-      ignored: ["**/src-tauri/**"],
+      ignored: [
+        "**/src-tauri/**",
+        "**/wuid_tunnel.db-shm",
+        "**/wuid_tunnel.db-wal",
+      ],
     },
   },
 

@@ -1,32 +1,27 @@
-# Dependencies
+# Rust
+target/
+debug/
+release/
+*.rs.bk
+*.rlib
+*.prof*
+.idea/
+.vscode/
+
+# Node.js/TypeScript
 node_modules/
-.pnp
-.pnp.js
-
-# Testing
-coverage/
-
-# Production
 dist/
 build/
+*.log
+.env*
 
-# Misc
+# macOS
 .DS_Store
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# IDEs
+*.swp
+Thumbs.db
 
-# Tauri
-src-tauri/target/
+# Build artifacts
+*.d.ts
+*.js.map
